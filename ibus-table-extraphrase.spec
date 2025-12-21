@@ -8,6 +8,11 @@ Url:		https://code.google.com/p/ibus/
 Source0:	http://ibus.googlecode.com/files/%{name}-%{version}.tar.gz
 Source10:	%{name}.rpmlintrc
 Patch0:		ibus-table-extraphrase-0.1.2.20090102-noarch.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	python-devel
 BuildRequires:	ibus-table-devel
 Requires:	ibus-table
