@@ -1,10 +1,10 @@
 Summary:	Chinese extra phrases for ibus-table based IME
 Name:		ibus-table-extraphrase
 Version:	1.3.9.20110826
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		System/Internationalization
-Url:		https://code.google.com/p/ibus/
+Url:		https://github.com/acevery/ibus-table-extraphrase
 Source0:	http://ibus.googlecode.com/files/%{name}-%{version}.tar.gz
 Source10:	%{name}.rpmlintrc
 Patch0:		ibus-table-extraphrase-0.1.2.20090102-noarch.patch
